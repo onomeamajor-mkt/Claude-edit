@@ -12,7 +12,7 @@ Report only what is left that needs the person's judgement.
 ```
 python3 <this skill>/scripts/review.py final.mp4 --out review/
 # when the voice and music are separate files, also check the mix:
-python3 <this skill>/scripts/review.py final.mp4 --out review/ --voice voice.wav --music music.wav
+python3 <this skill>/scripts/review.py final.mp4 --out review/ --voice voice.wav --music music.wav --music-gain 0.1   (gain = the volume each plays at in the edit)
 ```
 It prints FLAG lines and writes `review/sheet.jpg` (one frame per shot, timestamps, faces boxed
 green, the area covered by TikTok/Reels/Shorts buttons and caption tinted red) and

@@ -87,6 +87,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video"); ap.add_argument("--out", default=None)
     ap.add_argument("--voice"); ap.add_argument("--music")
+    ap.add_argument("--voice-gain", type=float, default=1.0, help="volume the voice plays at in the edit (e.g. data-volume)")
+    ap.add_argument("--music-gain", type=float, default=1.0, help="volume the music plays at in the edit (e.g. data-volume 0.16)")
     a = ap.parse_args()
     out = a.out or os.path.splitext(a.video)[0] + "_review"
     os.makedirs(f"{out}/shots", exist_ok=True)
@@ -114,7 +116,10 @@ def main():
         F("no audio track")
 
     if a.voice and a.music:
+        import math
         vi, _, _ = loudness(a.voice); mi, _, _ = loudness(a.music)
+        if vi is not None: vi = round(vi + 20 * math.log10(a.voice_gain), 1)
+        if mi is not None: mi = round(mi + 20 * math.log10(a.music_gain), 1)
         rep.update(voice_lufs=vi, music_lufs=mi)
         if vi is not None and mi is not None and vi - mi < 12:
             F(f"music only {vi - mi:.1f} LU under the voice: duck it to 15-20 LU below")
