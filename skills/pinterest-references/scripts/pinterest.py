@@ -30,6 +30,9 @@ def canonical(url):
         url, _ = get(url)  # follow the short-link redirect
     p = urllib.parse.urlparse(url)
     path = re.sub(r"/+", "/", p.path)
+    m = re.match(r"/pin/(\d+)", path)
+    if m:  # shared links end in /sent/?invite_code=...&sender=...: keep only the pin id
+        return f"https://www.pinterest.com/pin/{m.group(1)}/"
     return "https://www.pinterest.com" + (path if path.endswith("/") else path + "/")
 
 
