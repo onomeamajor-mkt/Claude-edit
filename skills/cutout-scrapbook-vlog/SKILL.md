@@ -8,6 +8,8 @@ description: Vertical creator-vlog style (TikTok/Reels/Shorts) - the speaker cut
 Vertical 1080x1920, 30 fps. Voiceover-led, very fast: a new set or sticker every 1-2 s.
 A ~20 s intro holds about 55 words. Warm, playful, handmade: a digital scrapbook.
 
+Write the script with `short-form-script` (unless one is given) and run `anti-slop-review` on
+every render. Pinterest boards for sets and palette: `pinterest-references`.
 Load `motion-doctrine` first, `tactile-motion-director` Mode 2 for boil/jitter on the drawn
 props, `media-use` for music, sound and any props you need to source, and `hyperframes` to build it.
 
