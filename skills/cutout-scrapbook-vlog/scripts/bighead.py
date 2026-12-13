@@ -18,7 +18,10 @@ def head_params(det, img):
     _, faces = det.detect(np.ascontiguousarray(img[:, :, :3]))
     if faces is None:
         return None
-    return faces[np.argmax(faces[:, 2] * faces[:, 3])][:4].astype(np.float64)
+    # the subject: confidence weighted by size, so a small background face or a large
+    # low-confidence false hit (hair, a poster) does not win
+    score = faces[:, -1] * np.sqrt(faces[:, 2] * faces[:, 3])
+    return faces[np.argmax(score)][:4].astype(np.float64)
 
 
 def enlarge(img, box, scale):
