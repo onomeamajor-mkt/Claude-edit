@@ -93,3 +93,12 @@
   LOS ✈ code) → But first, the visa + SCHENGEN VISA stamp → "Every document. One checklist." app-style checklist
   ticking 5 docs → WALK IN READY with the cover photo inside the letters (cropped from the cover, Big Ben left out)
   → guide reveal with chips (FREE GUIDE / For Nigerian travellers / Every document, explained) → Download free, Link in bio.
+
+## 2026-12-21: v9 – beat ad + voice-over, cleaned up
+- v9 = `output/denvik-beat-ad-vo-v9.mp4` (19.5 s; `studio/src/BeatAdVO.tsx`, comp `DenvikBeatAdVO`; v8 file untouched).
+  Voice (studio/public/vo8, Kokoro af_heart, compressed/EQ'd): "Dreaming of Europe?" / Paris. Rome. Amsterdam.
+  Barcelona. (one per city beat) / "But first… the visa." / "Every document, on one simple checklist." /
+  "So you walk in ready." / "Get the Schengen Visa Application Playbook. Free, for Nigerian travellers." /
+  "Download it free. Link in bio." Music ducks ~8 dB under the voice (pop195.wav, 19.5 s).
+  Cleanups: plane flies along dotted LOS→code route each city beat; pixelated zoom replaced by yellow-led circle
+  wipe on the drop; end card slides up; Instagram safe zones respected; credit line on end card. ~1 min render.

@@ -9,6 +9,7 @@ import { PopupBookFast } from "./PopupBookFast";
 import { PopupBookGuide } from "./PopupBookGuide";
 import { FlatLay, FL_DURATION } from "./FlatLay";
 import { BeatAd, BEAT_AD_DURATION } from "./BeatAd";
+import { BeatAdVO, BEAT_AD_VO_DURATION } from "./BeatAdVO";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -85,6 +86,15 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         defaultProps={{ music: "music/pop.wav" as string | null }}
+      />
+      <Composition
+        id="DenvikBeatAdVO"
+        component={BeatAdVO}
+        durationInFrames={BEAT_AD_VO_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ music: "music/pop195.wav" as string | null }}
       />
     </>
   );
