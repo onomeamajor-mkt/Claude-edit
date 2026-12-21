@@ -29,3 +29,15 @@
   Lines approved by the person.
 - Music: generated locally with MusicGen-small (`studio/public/music/bed.wav`); SFX from media-use skill (Pixabay licence).
 - Santa's face uses a light amber tint (#F6D7A6) for skin; everything else is brand colours.
+
+## 2026-12-21: v2 feedback → v3 "The Nervous Passport" (3D)
+- Feedback on v2: still cliché; wants world-class, WHITE background, 3D illustrations, warm voices, entertaining.
+- Person chose the "Nervous passport" story and the best FREE voices (no HeyGen).
+- v3 = `output/denvik-nervous-passport-v3.mp4` (code `studio/src/Passport3D.tsx`, composition `DenvikNervousPassport`).
+  Real 3D (react-three-fiber via @remotion/three) on white: a passport character trembles in a queue,
+  "Next!", a gift slides in ("For you, from Denvik"), the Playbook flies out, it reads (pages flip),
+  gains confidence, struts to the desk, "Purpose of your trip?", a stamp thumps APPROVED on its forehead,
+  confetti, then logo + "Merry Christmas" + Link in bio.
+- Voices: narrator Kokoro `af_heart`, officer `am_michael`, warm EQ + light room (files `studio/public/vo3/`).
+- IMPORTANT: 3D renders must use concurrency 1 (set in remotion.config.ts) or ~15% of frames come out blank.
+  A full 3D render takes ~18 minutes.
