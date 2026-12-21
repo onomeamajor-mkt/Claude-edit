@@ -61,3 +61,14 @@
   Faster turns, tinted chapter pages (light ocean / light amber / light navy) with 01/02/03 numerals,
   plain pine trees (no stars/lights), new upbeat travel music (`studio/public/music/travel.wav`),
   voice lines in `studio/public/vo5`. No "Christmas"/"holiday" anywhere. 600/600 frames checked.
+
+## 2026-12-21: v6 – the real product: Schengen Visa APPLICATION Playbook (free guide)
+- Person shared the real cover (`inputs/playbook-cover.jpg`): "Schegen Visa Application Playbook — A guide to the
+  documents and other requirements Nigerian tourists need to prepare for a Schengen visa application. A Denvik Travels Guide."
+  Note: their cover spells it "SCHEGEN" (typo; its own subtitle says Schengen). Video keeps "SCHENGEN" — flagged to person.
+- v6 = `output/denvik-playbook-guide-v6.mp4` (24 s; `studio/src/PopupBookGuide.tsx`, composition `DenvikPlaybookGuide`).
+  Chapter 01 = "The documents" with checklist cards (valid passport, bank statements, travel insurance,
+  flight & hotel booking); cover reads VISA APPLICATION; end card explains the free guide + FREE DOWNLOAD · LINK IN BIO.
+  Voice (studio/public/vo6): "Every trip to Europe begins with one application. And the right documents make all
+  the difference. So walk in ready. Get the Schengen Visa Application Playbook, from Denvik Travels. A free guide to
+  every document and requirement Nigerian tourists need. Download it free. Link in bio."

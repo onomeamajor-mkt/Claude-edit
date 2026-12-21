@@ -42,7 +42,7 @@ const e = (f: number, a: number, b: number, from: number, to: number, ez = inOut
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 
 /* ---------------- timing ---------------- */
-export const V = { v1: 8, v2: 96, v3: 196, v4: 332, v5: 516 };
+export const V = { v1: 8, v2: 96, v3: 196, v4: 326, v5: 516 };
 const T = {
   coverOpen: 18,
   s1: [40, 50, 82, 92, 102],
@@ -259,7 +259,7 @@ const buildTextures = (logo: HTMLImageElement): Tex => {
     c.fillText("SCHENGEN", W / 2 + 20, 620);
     c.fillStyle = WHITE;
     c.font = `800 60px ${HEAD}`;
-    c.fillText("VISA INTERVIEW", W / 2 + 20, 700);
+    c.fillText("VISA APPLICATION", W / 2 + 20, 700);
     c.fillStyle = SUN;
     c.font = `900 136px ${HEAD}`;
     c.fillText("PLAYBOOK", W / 2 + 20, 840);
@@ -985,7 +985,7 @@ export const PopupBookFast: React.FC<{ music?: string | null }> = ({ music }) =>
       ) : null}
       {(Object.keys(V) as (keyof typeof V)[]).map((k) => (
         <Sequence key={k} name={`Voice ${k}`} from={V[k]} layout="none">
-          <Audio src={staticFile(`vo5/${k}.wav`)} />
+          <Audio src={staticFile(`vo5/${k === "v4" ? "v4b" : k}.wav`)} />
         </Sequence>
       ))}
       <Sfx at={T.coverOpen} src="sfx/paper-turn.wav" volume={0.45} />
