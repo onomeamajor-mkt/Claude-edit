@@ -41,3 +41,14 @@
 - Voices: narrator Kokoro `af_heart`, officer `am_michael`, warm EQ + light room (files `studio/public/vo3/`).
 - IMPORTANT: 3D renders must use concurrency 1 (set in remotion.config.ts) or ~15% of frames come out blank.
   A full 3D render takes ~18 minutes.
+
+## 2026-12-21: v4 "The Pop-up Book" (entirely new concept)
+- Ask: "something entirely different… exceptional".
+- v4 = `output/denvik-popup-book-v4.mp4` (code `studio/src/PopupBook.tsx`, composition `DenvikPopupBook`).
+  The film happens inside the Playbook: closed book on white opens, paper pop-ups rise with soft shadows:
+  01 the interview (consulate, traveller, question cards) → 02 walk in ready (walks to the desk, APPROVED card,
+  paper confetti) → 03 Europe is waiting (layered winter skyline, paper plane with dotted flight path) →
+  book closes on its cover; logo + Merry Christmas + Link in bio.
+- Narrator: Kokoro af_heart, warm EQ (studio/public/vo4). Music: new MusicGen music-box/strings bed
+  (studio/public/music/book.wav). Paper page/pop sounds synthesized (studio/public/sfx/paper-*.wav).
+- Rendered with concurrency 1: 900/900 frames checked, none blank. ~27 min per full render.
