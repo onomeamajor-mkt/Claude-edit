@@ -19,3 +19,13 @@
 - Scenes: trip checklist (NOT READY) → amber "One desk. One officer." → question stamps → book reveal → inside list → logo end card.
 - Wording was drafted by Claude: waiting for the person to confirm it, especially the "inside the playbook" lines and "Out now · link in bio".
 - Output: `output/denvik-playbook-v1.mp4`.
+
+## 2026-12-21: v1 feedback → new concept, v2 "Santa's call"
+- Feedback on v1: too cliché, too much text. Wants a story/animation, modern design, voice-over, less text.
+- v2 = `output/denvik-santa-call-v2.mp4` (code `studio/src/SantaCall.tsx`, composition `DenvikSantaCall`).
+  Phone rings ("Santa Claus · North Pole") → answered, Santa speaks (voice wave) → gift box drops,
+  bow pops, lid flies, Playbook rises and opens, pages flip → logo end card "Merry Christmas · Link in bio".
+- Voice: free local Kokoro voice `bm_george`, slowed and deepened (files `studio/public/vo/l1-6.wav`).
+  Lines approved by the person.
+- Music: generated locally with MusicGen-small (`studio/public/music/bed.wav`); SFX from media-use skill (Pixabay licence).
+- Santa's face uses a light amber tint (#F6D7A6) for skin; everything else is brand colours.
