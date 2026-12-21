@@ -5,6 +5,7 @@ import { SantaCall } from "./SantaCall";
 import { Test3D } from "./Test3D";
 import { NervousPassport } from "./Passport3D";
 import { PopupBook } from "./PopupBook";
+import { PopupBookFast } from "./PopupBookFast";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -45,6 +46,15 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         defaultProps={{ music: "music/book.wav" as string | null }}
+      />
+      <Composition
+        id="DenvikPopupBookFast"
+        component={PopupBookFast}
+        durationInFrames={600}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ music: "music/travel.wav" as string | null }}
       />
     </>
   );

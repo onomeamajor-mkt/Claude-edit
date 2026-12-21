@@ -52,3 +52,12 @@
 - Narrator: Kokoro af_heart, warm EQ (studio/public/vo4). Music: new MusicGen music-box/strings bed
   (studio/public/music/book.wav). Paper page/pop sounds synthesized (studio/public/sfx/paper-*.wav).
 - Rendered with concurrency 1: 900/900 frames checked, none blank. ~27 min per full render.
+
+## 2026-12-21: v5 – faster pop-up book, no Christmas
+- Notes on v4: make it fast; "SCHEGEN" (the voice said "SHEN-jen" because I had spelled it "Shengen" for the
+  voice; now spelled "Schengen" → says SHENG-en; on-screen spelling kept as official SCHENGEN, flagged to person);
+  make it pleasant; remove Christmas/holiday entirely; end with "Link in bio to download".
+- v5 = `output/denvik-popup-book-v5.mp4` (20 s; code `studio/src/PopupBookFast.tsx`, composition `DenvikPopupBookFast`).
+  Faster turns, tinted chapter pages (light ocean / light amber / light navy) with 01/02/03 numerals,
+  plain pine trees (no stars/lights), new upbeat travel music (`studio/public/music/travel.wav`),
+  voice lines in `studio/public/vo5`. No "Christmas"/"holiday" anywhere. 600/600 frames checked.
