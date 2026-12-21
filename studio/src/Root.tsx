@@ -7,6 +7,7 @@ import { NervousPassport } from "./Passport3D";
 import { PopupBook } from "./PopupBook";
 import { PopupBookFast } from "./PopupBookFast";
 import { PopupBookGuide } from "./PopupBookGuide";
+import { FlatLay, FL_DURATION } from "./FlatLay";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -61,6 +62,15 @@ export const RemotionRoot: React.FC = () => {
         id="DenvikPlaybookGuide"
         component={PopupBookGuide}
         durationInFrames={720}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ music: "music/travel24.wav" as string | null }}
+      />
+      <Composition
+        id="DenvikFlatLay"
+        component={FlatLay}
+        durationInFrames={FL_DURATION}
         fps={30}
         width={1080}
         height={1920}

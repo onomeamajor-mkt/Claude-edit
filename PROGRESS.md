@@ -72,3 +72,13 @@
   Voice (studio/public/vo6): "Every trip to Europe begins with one application. And the right documents make all
   the difference. So walk in ready. Get the Schengen Visa Application Playbook, from Denvik Travels. A free guide to
   every document and requirement Nigerian tourists need. Download it free. Link in bio."
+
+## 2026-12-21: v7 – photoreal stop-motion flat-lay (new style)
+- Ask: a different style people would wonder whether it's AI / real.
+- v7 = `output/denvik-flatlay-v7.mp4` (23 s; `studio/src/FlatLay.tsx`, composition `DenvikFlatLay`).
+  Top-down product shoot on a paper desk, warm window light with soft leaf + window-frame shadows (PCSS),
+  objects move "on twos" (12 fps stop-motion), light flicker, film grain + vignette. Documents arrive as the
+  narrator names them (passport, bank statements, travel insurance, flight & hotel bookings, photos, sticky note),
+  then the real guide (inputs/playbook-cover.jpg as a glossy printed booklet) slides in and the documents tidy
+  into a neat stack under it; logo + FREE DOWNLOAD · LINK IN BIO.
+- Voice in studio/public/vo7. Gotcha: shadow-only "gobo" plane needs side/shadowSide DoubleSide to cast.
