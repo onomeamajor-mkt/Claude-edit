@@ -82,3 +82,14 @@
   then the real guide (inputs/playbook-cover.jpg as a glossy printed booklet) slides in and the documents tidy
   into a neat stack under it; logo + FREE DOWNLOAD · LINK IN BIO.
 - Voice in studio/public/vo7. Gotcha: shadow-only "gobo" plane needs side/shadowSide DoubleSide to cast.
+
+## 2026-12-21: v8 – "Expedia-style" beat-cut motion graphics ad
+- Feedback on v7: not world-class; asked whether Expedia would like it. Honest answer given (synthetic voice,
+  generated music, nothing filmed, idea expected, cover typo/Big Ben). Then: "create like it's for Expedia".
+- v8 = `output/denvik-beat-ad-v8.mp4` (18 s, 2D, ~1 min render; `studio/src/BeatAd.tsx`, comp `DenvikBeatAd`).
+  No voice-over (music + bold type). New MusicGen pop track (`studio/public/music/pop.wav`, trimmed 0.38 s so
+  beat 0 = frame 0); beats detected with librosa → `studio/src/beats.json`; every cut/pop lands on a beat; the
+  zoom-through starts on the drop. Scenes: Dreaming of EUROPE? → city flashes (Paris/Rome/Amsterdam/Barcelona,
+  LOS ✈ code) → But first, the visa + SCHENGEN VISA stamp → "Every document. One checklist." app-style checklist
+  ticking 5 docs → WALK IN READY with the cover photo inside the letters (cropped from the cover, Big Ben left out)
+  → guide reveal with chips (FREE GUIDE / For Nigerian travellers / Every document, explained) → Download free, Link in bio.
