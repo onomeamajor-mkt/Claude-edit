@@ -10,3 +10,12 @@
 
 ## Next
 - Waiting for the person's first video request (a video to recreate, or an idea).
+
+## 2026-12-21: Denvik Travels – Schengen Visa Interview Playbook reel, v1
+- 30 s, 1080×1920 (Instagram Reel), 30 fps, silent. Code: `studio/src/Playbook.tsx` (composition `DenvikPlaybook`).
+- Logo: `inputs/denvik-logo.png` (cropped copies in `studio/public/`).
+- Brand colours from the logo: navy #2F426C, ocean #155D8D, amber #E39801, sunflower #FFCC00, brick #9E2314, white.
+- Fonts: Archivo (headlines), IBM Plex Mono (ticket/stamp text).
+- Scenes: trip checklist (NOT READY) → amber "One desk. One officer." → question stamps → book reveal → inside list → logo end card.
+- Wording was drafted by Claude: waiting for the person to confirm it, especially the "inside the playbook" lines and "Out now · link in bio".
+- Output: `output/denvik-playbook-v1.mp4`.
