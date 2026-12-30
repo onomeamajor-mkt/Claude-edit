@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Forty Shops</title>
+    <script src="lib/gsap.min.js"></script>
+    <style>
+      @font-face{font-family:"Bricolage Grotesque";src:url("assets/fonts/bricolage.woff2") format("woff2");font-weight:200 800}
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#14204a; }
+      #stage { position:absolute; inset:0; background:#14204a; }
+      #street { position:absolute; left:0; top:0; width:1080px; height:1920px; display:block; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="61.2" data-width="1080" data-height="1920">
+      <div id="stage"><canvas id="street" width="1080" height="1920"></canvas></div>
+      <div id="titles" data-composition-id="titles" data-composition-src="compositions/titles.html" data-start="0" data-duration="61.2" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="61.2" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <audio id="voice" src="assets/audio/voice.wav" data-start="0" data-duration="61.2" data-track-index="3" data-volume="1"></audio>
+      <audio id="music" src="assets/audio/music.wav" data-start="0" data-duration="61.2" data-track-index="4" data-volume="1"></audio>
+      <audio id="effects" src="assets/audio/effects.wav" data-start="0" data-duration="61.2" data-track-index="5" data-volume="1"></audio>
+    </div>
+    <script src="lib/forty-shops.js"></script>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+      let world = null, last = 0;
+      window.addEventListener("hf-seek", (e) => { last = e.detail.time; if (world) world.render(last); });
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      window.__hf.buildReady["street"] = document.fonts.load('800 40px "Bricolage Grotesque"').then(() => {
+        world = FortyShops.createWorld(document.getElementById("street"));
+        world.render(last);
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+<template>
+  <style>
+    @font-face{font-family:"Bricolage Grotesque";src:url("assets/fonts/bricolage.woff2") format("woff2");font-weight:200 800}
+    #root { position:absolute; inset:0; font-family:"Bricolage Grotesque"; font-weight:800; color:#fff; letter-spacing:-.035em; }
+    .t { position:absolute; left:140px; width:748px; text-align:center; }
+    .t > div { position:relative; }
+    .ink { color:#14204a; }
+    .big { font-size:320px; line-height:.8; letter-spacing:-.06em; }
+    .mid { font-size:84px; line-height:.98; }
+    .small { font-size:46px; line-height:1.1; letter-spacing:-.015em; }
+    .src { font-size:30px; line-height:1.2; letter-spacing:0; font-weight:600; color:#c9d3ff; }
+    .night { text-shadow:0 0 34px rgba(12,20,60,.9), 0 4px 0 rgba(12,20,60,.65); }
+    .y { color:#ffc53a; } .r { color:#c4200a; }
+    .bub { position:relative; display:inline-block; background:#fff; color:#14204a; border-radius:46px; padding:30px 44px 34px; font-size:58px; line-height:1.05; letter-spacing:-.025em; box-shadow:0 14px 0 rgba(20,32,74,.28); }
+    .bub svg { position:absolute; left:50%; margin-left:-30px; bottom:-42px; width:60px; height:46px; }
+    .slab { display:inline-block; background:#14204a; border-radius:22px; padding:16px 32px 26px; font-size:88px; line-height:1; white-space:nowrap; }
+    .strike { position:absolute; left:170px; top:122px; width:408px; height:30px; border-radius:15px; background:#ff4a2e; transform-origin:0 50%; }
+  </style>
+  <div id="root" data-composition-id="titles" data-width="1080" data-height="1920">
+    <div id="hook" class="clip t ink" style="top:300px" data-start="0" data-duration="3.75" data-track-index="0"><div id="hook-in">
+      <div id="hook-n" class="big r" style="font-size:300px">37</div><div id="hook-a" class="mid" style="margin-top:30px;font-size:78px">of these 40 shops</div><div id="hook-b" class="mid" style="font-size:78px">are about to vanish</div></div></div>
+
+    <div id="ask" class="clip t" style="top:560px" data-start="7.7" data-duration="2.5" data-track-index="0"><div id="ask-in"><div id="ask-bub" class="bub"><span id="ask-text">best coffee near me?</span><svg viewBox="0 0 60 46"><path d="M4 0H56L26 44Z" fill="#fff"/></svg></div></div></div>
+
+    <div id="three" class="clip t night" style="top:330px" data-start="11.95" data-duration="1.35" data-track-index="0"><div id="three-in"><div class="big y">3</div><div class="mid" style="margin-top:30px">named</div></div></div>
+    <div id="dark" class="clip t night" style="top:330px" data-start="13.3" data-duration="1.0" data-track-index="0"><div id="dark-in"><div class="big">37</div><div class="mid" style="margin-top:30px">never mentioned</div></div></div>
+
+    <div id="stat" class="clip t night" style="top:300px" data-start="18.5" data-duration="6.8" data-track-index="0"><div id="stat-in">
+      <div style="position:relative;height:216px"><div id="stat-6" class="big" style="position:absolute;left:0;top:0;width:360px;text-align:right;font-size:270px">6</div><div id="stat-45" class="big y" style="position:absolute;left:0;top:0;width:360px;text-align:right;font-size:270px">45</div>
+        <div class="mid" style="position:absolute;left:396px;top:28px;text-align:left">in 100</div><div id="stat-25" class="mid" style="position:absolute;left:396px;top:114px;text-align:left">in 2025</div><div id="stat-26" class="mid y" style="position:absolute;left:396px;top:114px;text-align:left">in 2026</div></div>
+      <div class="src" style="margin-top:26px">used AI to find a local business (BrightLocal)</div></div></div>
+
+    <div id="same" class="clip t night" style="top:310px" data-start="30.95" data-duration="2.3" data-track-index="0"><div id="same-in"><div class="mid">Same list twice?</div><div class="big y" style="font-size:270px;margin-top:40px">&lt;1%</div><div class="src" style="margin-top:36px">SparkToro and Gumshoe, 2026</div></div></div>
+
+    <div id="rank" class="clip t night" style="top:350px" data-start="33.5" data-duration="2.1" data-track-index="0"><div id="rank-in"><div id="rank-n" class="big">#1</div><div id="rank-x" class="strike"></div></div></div>
+    <div id="often" class="clip t night" style="top:320px" data-start="35.6" data-duration="2.75" data-track-index="0"><div id="often-in"><div class="mid">Your shop, named</div><div style="position:relative;height:270px;margin-top:36px"><div id="often-0" class="big" style="position:absolute;inset:0">0×</div><div id="often-1" class="big y" style="position:absolute;inset:0">1×</div><div id="often-2" class="big y" style="position:absolute;inset:0">2×</div><div id="often-3" class="big y" style="position:absolute;inset:0">3×</div></div></div></div>
+
+    <div id="prompt" class="clip t" style="top:318px" data-start="53.4" data-duration="7.8" data-track-index="1"><div id="prompt-in"><div class="bub" style="font-size:52px"><span>best ____ in my town?</span><svg viewBox="0 0 60 46"><path d="M4 0H56L26 44Z" fill="#fff"/></svg></div></div></div>
+    <div id="cta" class="clip t" style="top:490px" data-start="56.55" data-duration="4.65" data-track-index="0"><div id="cta-in"><div id="cta-a"><span class="slab">Ask AI 3 times</span></div><div id="cta-b" style="margin-top:14px"><span class="slab y">Count your name</span></div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const slam = (s, t, d = .32) => tl.fromTo(s, { scale: 1.5, opacity: 0, filter: "blur(12px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: d, ease: "power4.out" }, t);
+    const out = (s, t) => tl.fromTo(s, { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(10px)", duration: .16, ease: "power2.in", immediateRender: false }, t);
+    const swap = (a, b, t) => { tl.set(a, { opacity: 0 }, t); tl.fromTo(b, { opacity: 0, scale: 1.35 }, { opacity: 1, scale: 1, duration: .3, ease: "power4.out" }, t); };
+    tl.fromTo("#hook-n", { scale: 1.22 }, { scale: 1, duration: .45, ease: "power4.out" }, 0);
+    // the promise carries itself out: the words go dark first, then the number drops
+    tl.fromTo("#hook-in", { y: 0, opacity: 1 }, { y: -520, opacity: 1, duration: .32, ease: "power3.in" }, 3.4);
+    tl.fromTo("#ask-bub", { scale: 0, transformOrigin: "50% 100%" }, { scale: 1, duration: .28, ease: "back.out(1.6)" }, 7.7);
+    tl.fromTo("#ask-text", { clipPath: "inset(-10% 100% -20% 0%)" }, { clipPath: "inset(-10% 0% -20% 0%)", duration: 1.35, ease: "steps(20)" }, 7.9);
+    slam("#three-in", 11.95); slam("#dark-in", 13.3, .26); out("#dark-in", 14.1);
+    slam("#stat-in", 18.5); swap("#stat-6", "#stat-45", 23.4); swap("#stat-25", "#stat-26", 22.4); out("#stat-in", 25.1);
+    tl.fromTo("#same-in", { y: 60, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: .3, ease: "expo.out" }, 30.95); out("#same-in", 33.05);
+    slam("#rank-in", 33.5); tl.fromTo("#rank-x", { scaleX: 0, rotation: -9 }, { scaleX: 1, rotation: -9, duration: .2, ease: "power3.inOut" }, 34.75); out("#rank-in", 35.42);
+    tl.fromTo("#often-in", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: .2, ease: "power2.out" }, 35.6);
+    swap("#often-0", "#often-1", 36.3); swap("#often-1", "#often-2", 37.2); swap("#often-2", "#often-3", 37.8); out("#often-in", 38.18);
+    tl.fromTo("#prompt-in", { scale: 0, transformOrigin: "50% 100%" }, { scale: 1, duration: .3, ease: "back.out(1.6)" }, 53.45);
+    slam("#cta-a", 56.6, .3); slam("#cta-b", 57.82, .3);
+    window.__timelines["titles"] = tl;
+  </script>
+</template>
